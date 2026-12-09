@@ -1,20 +1,20 @@
 {
-  "name": "mcpypi",
-  "package": "mcpypi",
-  "version": "1.0.0",
-  "title": "مكتبة mcpypi — مكتبة pypi_query_mcp للغة APL للغة APL",
-  "description": "مكتبة pypi_query_mcp للغة APL. كلمات عربية للغة APL تلف حزمة pypi_query_mcp.",
-  "entry": "mcpypi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mcpypi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mcpypi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mcpypi"
+ "name": "mcpypi",
+ "package": "mcpypi",
+ "version": "1.0.0",
+ "title": "مكتبة mcpypi للغة APL",
+ "description": "مكتبة pypi_query_mcp للغة APL. كلمات عربية للغة APL تلف حزمة pypi_query_mcp.",
+ "entry": "mcpypi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mcpypi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mcpypi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mcpypi"
 }
