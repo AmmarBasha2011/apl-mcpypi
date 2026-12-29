@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mcpypi للغة APL
 
 مكتبة pypi_query_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pypi_query_mcp`.
